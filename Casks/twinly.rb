@@ -1,6 +1,6 @@
 cask "twinly" do
-  version "1.2.3"
-  sha256 "bd49368d7521da60a19a2102412b6291864915d4077133727229b7c7d2a98a94"
+  version "1.2.4"
+  sha256 "a4039044adb7d453d21a77e20bda5ed9944e321d36405a5bb97fc4456598ab76"
 
   url "https://github.com/onlymasumrana/Twinly/releases/download/v#{version}/Twinly.dmg"
   name "Twinly"
